@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "关键词黄底高亮",
+  "version": "1.0.0",
+  "description": "把页面中指定的关键词以黄底高亮显示，支持所有已打开标签页实时同步",
+  "permissions": ["storage"],
+  "action": {
+    "default_title": "关键词黄底高亮",
+    "default_popup": "popup.html"
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "css": ["highlight.css"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}
